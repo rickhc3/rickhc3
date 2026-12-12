@@ -2,13 +2,13 @@
 
 [Português](./README.md) · **English**
 
-I'm Rick, a self-taught software developer from São Paulo, Brazil. Before software, I studied History. The curiosity about how things work is still here.
+I'm Rick, a self-taught software developer from São Paulo, Brazil.
 
 My work centers on backend engineering: architecture, APIs and integrations, process automation, and modernizing legacy systems. I also work across frontend and infrastructure, including production operations and observability. My experience includes applications for the automotive and insurance sectors, along with document processing using AI and OCR.
 
-### On the workbench
+### Experiments
 
-Outside work, I explore Twitch tools, bots, monetization, and payment integrations. Audio, video, AI, and automation often find their way into those experiments. I'm also interested in game development and tools that make other developers' work simpler.
+In my personal projects, I explore Twitch tools, bots, monetization, and payment integrations, alongside audio and video processing, AI, and automation. I'm also interested in tools that simplify other developers' work.
 
 ### Tools
 
@@ -20,12 +20,6 @@ Outside work, I explore Twitch tools, bots, monetization, and payment integratio
 | Infrastructure | AWS · Kubernetes · Linux |
 | AI and computer vision | OpenAI API · OpenCV |
 | Version control and collaboration | Git · GitHub · GitLab |
-
-### Away from code
-
-History, Japanese culture, and learning Japanese. Retro consoles, video games, and a few rounds of Valorant.
-
-On the playlist: gothic rock, horror punk, and darkwave, with room for Gorillaz, Misfits, Type O Negative, The Cure, and Depeche Mode.
 
 ---
 
