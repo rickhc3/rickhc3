@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-labelledby="title desc">
+  <title id="title">Ricardo Arantes</title>
+  <desc id="desc">Rick. São Paulo, Brasil. An ivory wordmark on charcoal with a muted burgundy accent.</desc>
+  <rect width="1200" height="240" rx="6" fill="#141416"/>
+  <path d="M48 48h40" stroke="#995565" stroke-width="3"/>
+  <text x="48" y="94" fill="#b0a9ad" font-family="monospace" font-size="14" letter-spacing="4">RICKHC3</text>
+  <text x="45" y="160" fill="#eee8e2" font-family="Georgia, 'Times New Roman', serif" font-size="56">Ricardo Arantes</text>
+  <text x="48" y="202" fill="#b0a9ad" font-family="monospace" font-size="15">São Paulo, Brasil</text>
+</svg>
