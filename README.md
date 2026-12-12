@@ -2,13 +2,13 @@
 
 **Português** · [English](./README.en.md)
 
-Sou o Rick, desenvolvedor de software autodidata, de São Paulo. Antes do código, estudei História. A curiosidade por entender como as coisas funcionam continua por aqui.
+Sou o Rick, desenvolvedor de software autodidata, de São Paulo.
 
 Meu trabalho se concentra em backend: arquitetura, APIs e integrações, automação de processos e modernização de sistemas legados. Também passo pelo frontend e pela infraestrutura, incluindo operação e observabilidade em produção. Tenho experiência com aplicações para os setores automotivo e de seguros e com processamento de documentos usando IA e OCR.
 
-### Na bancada
+### Experimentos
 
-Fora do trabalho, exploro ferramentas para Twitch, bots, monetização e integrações de pagamentos. Áudio, vídeo, IA e automação aparecem com frequência nesses experimentos. Também me interesso por desenvolvimento de jogos e por ferramentas que tornem o trabalho de outros desenvolvedores mais simples.
+Nos meus projetos pessoais, exploro ferramentas para Twitch, bots, monetização e integrações de pagamentos, além de processamento de áudio e vídeo, IA e automação. Também me interesso por ferramentas que simplifiquem o trabalho de outros desenvolvedores.
 
 ### Ferramentas
 
@@ -20,12 +20,6 @@ Fora do trabalho, exploro ferramentas para Twitch, bots, monetização e integra
 | Infraestrutura | AWS · Kubernetes · Linux |
 | IA e visão computacional | OpenAI API · OpenCV |
 | Versionamento e colaboração | Git · GitHub · GitLab |
-
-### Fora do código
-
-História, cultura japonesa e estudo de japonês. Consoles retrô, videogames e algumas partidas de Valorant.
-
-Na trilha sonora: gothic rock, horror punk e darkwave, com espaço para Gorillaz, Misfits, Type O Negative, The Cure e Depeche Mode.
 
 ---
 
