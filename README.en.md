@@ -21,13 +21,6 @@ Outside work, I explore Twitch tools, bots, monetization, and payment integratio
 | AI and computer vision | OpenAI API · OpenCV |
 | Version control and collaboration | Git · GitHub · GitLab |
 
-### A public selection
-
-Two coding challenges exploring parts of that toolkit:
-
-- [**Montink**](https://github.com/rickhc3/montink-teste) — an e-commerce application built with PHP/CodeIgniter and Vue.js, covering inventory, a shopping cart, coupons, and webhook integration.
-- [**Coodesh Challenge**](https://github.com/rickhc3/coodesh-challenge) — a temporary email client built with Nuxt/Vue, integrating the DropMail API and browser notifications.
-
 ### Away from code
 
 History, Japanese culture, and learning Japanese. Retro consoles, video games, and a few rounds of Valorant.
