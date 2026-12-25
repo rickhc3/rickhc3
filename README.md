@@ -13,7 +13,7 @@ Gosto de aprender, explorar novas tecnologias e desenvolver soluções para prob
 - **Backend:** PHP, Laravel e Go
 - **Frontend:** JavaScript, Vue.js e Nuxt.js
 - **Banco de dados:** MySQL e PostgreSQL
-- **Infraestrutura:** AWS, Kubernetes e Linux
+- **Infraestrutura:** AWS e Linux
 
 ---
 
