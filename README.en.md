@@ -13,7 +13,7 @@ I enjoy learning, exploring new technologies, and building solutions to everyday
 - **Backend:** PHP, Laravel, and Go
 - **Frontend:** JavaScript, Vue.js, and Nuxt.js
 - **Databases:** MySQL and PostgreSQL
-- **Infrastructure:** AWS, Kubernetes, and Linux
+- **Infrastructure:** AWS and Linux
 
 ---
 
