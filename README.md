@@ -2,7 +2,7 @@
 
 **Português** · [English](./README.en.md)
 
-Sou o Rick, desenvolvedor de software autodidata, de São Paulo.
+Sou o Ricardo, desenvolvedor de software autodidata, de São Paulo.
 
 Meu trabalho se concentra em backend: arquitetura, APIs e integrações, automação de processos e modernização de sistemas legados. Também passo pelo frontend e pela infraestrutura, incluindo operação e observabilidade em produção. Tenho experiência com aplicações para os setores automotivo e de seguros e com processamento de documentos usando IA e OCR.
 
