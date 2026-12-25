@@ -1,29 +1,23 @@
-![Ricardo Arantes — Rick. São Paulo, Brazil.](./assets/profile-header.svg)
+![Ricardo Arantes — Rick](./assets/profile-header.svg)
 
 [Português](./README.md) · **English**
 
-I'm Rick, a self-taught software developer from São Paulo, Brazil.
+I'm Ricardo Arantes, a self-taught software developer from São Paulo, Brazil.
 
-My work centers on backend engineering: architecture, APIs and integrations, process automation, and modernizing legacy systems. I also work across frontend and infrastructure, including production operations and observability. My experience includes applications for the automotive and insurance sectors, along with document processing using AI and OCR.
+I primarily work with backend development, APIs, integrations, and software architecture, but I also have experience with frontend and infrastructure.
 
-### Experiments
+I enjoy learning, exploring new technologies, and building solutions to everyday problems.
 
-In my personal projects, I explore Twitch tools, bots, monetization, and payment integrations, alongside audio and video processing, AI, and automation. I'm also interested in tools that simplify other developers' work.
+### Technologies
 
-### Tools
-
-| Area | Technologies |
-| :--- | :--- |
-| Backend | PHP · Go · Laravel |
-| Frontend | JavaScript · Vue.js · Nuxt.js |
-| Data | MySQL · PostgreSQL |
-| Infrastructure | AWS · Kubernetes · Linux |
-| AI and computer vision | OpenAI API · OpenCV |
-| Version control and collaboration | Git · GitHub · GitLab |
+- **Backend:** PHP, Laravel, and Go
+- **Frontend:** JavaScript, Vue.js, and Nuxt.js
+- **Databases:** MySQL and PostgreSQL
+- **Infrastructure:** AWS, Kubernetes, and Linux
 
 ---
 
-My [terminal card](https://github.com/rickhc3/npx_card):
+You can also find me in your terminal:
 
 ```bash
 npx rickhc3
